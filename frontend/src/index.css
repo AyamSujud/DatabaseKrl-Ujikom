@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@font-face {
+  font-family: 'MyFont';
+  src: url('./assets/fonts/JNRfont.ttf') format('truetype');
+  font-weight: bolder;
+  font-style: normal;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-103%);
+  }
+}
+
+.animate-marquee {
+  display:flex;
+  width: max-content;
+  display: inline-block;
+  animation: marquee 20s linear infinite;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.6s ease-out;
+}
